@@ -4,8 +4,8 @@ This repository contains my DSA practice solutions.
 <!-- GENERATED-README:START -->
 # DSA_Practice — Auto-generated summary
 
-- Total problems discovered: **285**
-- Difficulty: **Easy**: 113, **Hard**: 35, **Medium**: 106, **Basic**: 31
+- Total problems discovered: **286**
+- Difficulty: **Easy**: 113, **Hard**: 36, **Medium**: 106, **Basic**: 31
 
 ---
 ## Array
@@ -293,6 +293,7 @@ This repository contains my DSA practice solutions.
 | Palindromic Path Queries in a Tree | Hard | — | [Palindromic Path Queries in a Tree](4209-palindromic-path-queries-in-a-tree) |
 | Partition Array According to Given Pivot | Medium | — | [Partition Array According to Given Pivot](2265-partition-array-according-to-given-pivot) |
 | Path Existence Queries in a Graph I | Medium | Python | [Path Existence Queries in a Graph I](3838-path-existence-queries-in-a-graph-i) |
+| Process Restricted Friend Requests | Hard | Python | [Process Restricted Friend Requests](2198-process-restricted-friend-requests) |
 | Process String with Special Operations II | Hard | Python | [Process String with Special Operations II](3939-process-string-with-special-operations-ii) |
 | Remove Methods From Project | Medium | Python | [Remove Methods From Project](3561-remove-methods-from-project) |
 | Remove Outermost Parentheses | Easy | Python | [Remove Outermost Parentheses](1078-remove-outermost-parentheses) |
