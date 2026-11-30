@@ -4,8 +4,8 @@ This repository contains my DSA practice solutions.
 <!-- GENERATED-README:START -->
 # DSA_Practice — Auto-generated summary
 
-- Total problems discovered: **286**
-- Difficulty: **Easy**: 113, **Hard**: 36, **Medium**: 106, **Basic**: 31
+- Total problems discovered: **287**
+- Difficulty: **Easy**: 113, **Hard**: 36, **Medium**: 107, **Basic**: 31
 
 ---
 ## Array
@@ -212,6 +212,7 @@ This repository contains my DSA practice solutions.
 | Problem | Difficulty | Language | Link |
 |---|---:|---|---|
 | Angle Between Hands of a Clock | Medium | Python | [Angle Between Hands of a Clock](1446-angle-between-hands-of-a-clock) |
+| Apply Discount Every n Orders | Medium | Python | [Apply Discount Every n Orders](1459-apply-discount-every-n-orders) |
 | Car Fleet | Medium | Python | [Car Fleet](883-car-fleet) |
 | Check if All A's Appears Before All B's | Easy | Python | [Check if All A's Appears Before All B's](2243-check-if-all-as-appears-before-all-bs) |
 | Check if There Is a Valid Parentheses String Path | Hard | Python | [Check if There Is a Valid Parentheses String Path](2349-check-if-there-is-a-valid-parentheses-string-path) |
