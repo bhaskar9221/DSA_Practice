@@ -4,8 +4,8 @@ This repository contains my DSA practice solutions.
 <!-- GENERATED-README:START -->
 # DSA_Practice — Auto-generated summary
 
-- Total problems discovered: **287**
-- Difficulty: **Easy**: 113, **Hard**: 36, **Medium**: 107, **Basic**: 31
+- Total problems discovered: **288**
+- Difficulty: **Easy**: 114, **Hard**: 36, **Medium**: 107, **Basic**: 31
 
 ---
 ## Array
@@ -241,6 +241,7 @@ This repository contains my DSA practice solutions.
 | Find Two Non-overlapping Sub-arrays Each With Target Sum | Medium | Python | [Find Two Non-overlapping Sub-arrays Each With Target Sum](1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | Find X Value of Array I | Medium | Python | [Find X Value of Array I](3831-find-x-value-of-array-i) |
 | Find X Value of Array II | Hard | Python | [Find X Value of Array II](3840-find-x-value-of-array-ii) |
+| First Matching Character From Both Ends | Easy | Python | [First Matching Character From Both Ends](4264-first-matching-character-from-both-ends) |
 | GCD of Odd and Even Sums | Easy | Python | [GCD of Odd and Even Sums](3995-gcd-of-odd-and-even-sums) |
 | Generate Parentheses | Medium | — | [Generate Parentheses](22-generate-parentheses) |
 | Image Overlap | Medium | Python | [Image Overlap](864-image-overlap) |
