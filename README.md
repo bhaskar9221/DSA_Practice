@@ -4,8 +4,8 @@ This repository contains my DSA practice solutions.
 <!-- GENERATED-README:START -->
 # DSA_Practice — Auto-generated summary
 
-- Total problems discovered: **288**
-- Difficulty: **Easy**: 114, **Hard**: 36, **Medium**: 107, **Basic**: 31
+- Total problems discovered: **289**
+- Difficulty: **Easy**: 114, **Hard**: 36, **Medium**: 108, **Basic**: 31
 
 ---
 ## Array
@@ -270,6 +270,7 @@ This repository contains my DSA practice solutions.
 | Minimum Cost of Buying Candies With Discount | Easy | Python | [Minimum Cost of Buying Candies With Discount](2248-minimum-cost-of-buying-candies-with-discount) |
 | Minimum Moves to Clean the Classroom | Medium | Python | [Minimum Moves to Clean the Classroom](3870-minimum-moves-to-clean-the-classroom) |
 | Minimum Moves to Equal Array Elements II | Medium | Python | [Minimum Moves to Equal Array Elements II](462-minimum-moves-to-equal-array-elements-ii) |
+| Minimum Number of Food Buckets to Feed the Hamsters | Medium | Python | [Minimum Number of Food Buckets to Feed the Hamsters](2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | Minimum Number of Pushes to Type Word I | Easy | — | [Minimum Number of Pushes to Type Word I](3275-minimum-number-of-pushes-to-type-word-i) |
 | Minimum Operations to Make Elements Within K Subarrays Equal | Hard | — | [Minimum Operations to Make Elements Within K Subarrays Equal](3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | Minimum Operations to Reduce X to Zero | Medium | Python | [Minimum Operations to Reduce X to Zero](1776-minimum-operations-to-reduce-x-to-zero) |
