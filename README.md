@@ -4,8 +4,8 @@ This repository contains my DSA practice solutions.
 <!-- GENERATED-README:START -->
 # DSA_Practice — Auto-generated summary
 
-- Total problems discovered: **291**
-- Difficulty: **Easy**: 114, **Hard**: 36, **Medium**: 110, **Basic**: 31
+- Total problems discovered: **292**
+- Difficulty: **Easy**: 115, **Hard**: 36, **Medium**: 110, **Basic**: 31
 
 ---
 ## Array
@@ -215,6 +215,7 @@ This repository contains my DSA practice solutions.
 | Apply Discount Every n Orders | Medium | Python | [Apply Discount Every n Orders](1459-apply-discount-every-n-orders) |
 | Car Fleet | Medium | Python | [Car Fleet](883-car-fleet) |
 | Check if All A's Appears Before All B's | Easy | Python | [Check if All A's Appears Before All B's](2243-check-if-all-as-appears-before-all-bs) |
+| Check If String Is a Prefix of Array | Easy | — | [Check If String Is a Prefix of Array](2093-check-if-string-is-a-prefix-of-array) |
 | Check if There Is a Valid Parentheses String Path | Hard | Python | [Check if There Is a Valid Parentheses String Path](2349-check-if-there-is-a-valid-parentheses-string-path) |
 | Concatenate Non-Zero Digits and Multiply by Sum II | Medium | Python | [Concatenate Non-Zero Digits and Multiply by Sum II](4136-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | Construct Uniform Parity Array I | Easy | Python | [Construct Uniform Parity Array I](4256-construct-uniform-parity-array-i) |
