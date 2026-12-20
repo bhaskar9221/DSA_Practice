@@ -4,8 +4,8 @@ This repository contains my DSA practice solutions.
 <!-- GENERATED-README:START -->
 # DSA_Practice — Auto-generated summary
 
-- Total problems discovered: **292**
-- Difficulty: **Easy**: 115, **Hard**: 36, **Medium**: 110, **Basic**: 31
+- Total problems discovered: **293**
+- Difficulty: **Easy**: 115, **Hard**: 36, **Medium**: 111, **Basic**: 31
 
 ---
 ## Array
@@ -321,6 +321,7 @@ This repository contains my DSA practice solutions.
 | Subarrays Distinct Element Sum of Squares II | Hard | — | [Subarrays Distinct Element Sum of Squares II](3139-subarrays-distinct-element-sum-of-squares-ii) |
 | Sum Game | Medium | Python | [Sum Game](2039-sum-game) |
 | Sum of Squares of Special Elements | Easy | Python | [Sum of Squares of Special Elements](2844-sum-of-squares-of-special-elements) |
+| Sum of Subarray Ranges | Medium | — | [Sum of Subarray Ranges](2227-sum-of-subarray-ranges) |
 | Total Waviness of Numbers in Range I | Medium | Python | [Total Waviness of Numbers in Range I](4057-total-waviness-of-numbers-in-range-i) |
 | Unique 3-Digit Even Numbers | Easy | — | [Unique 3-Digit Even Numbers](3799-unique-3-digit-even-numbers) |
 | Valid Parenthesis String | Medium | Python | [Valid Parenthesis String](678-valid-parenthesis-string) |
