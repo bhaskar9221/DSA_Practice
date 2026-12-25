@@ -4,8 +4,8 @@ This repository contains my DSA practice solutions.
 <!-- GENERATED-README:START -->
 # DSA_Practice — Auto-generated summary
 
-- Total problems discovered: **295**
-- Difficulty: **Easy**: 115, **Hard**: 37, **Medium**: 112, **Basic**: 31
+- Total problems discovered: **296**
+- Difficulty: **Easy**: 115, **Hard**: 37, **Medium**: 113, **Basic**: 31
 
 ---
 ## Array
@@ -214,6 +214,7 @@ This repository contains my DSA practice solutions.
 | Angle Between Hands of a Clock | Medium | Python | [Angle Between Hands of a Clock](1446-angle-between-hands-of-a-clock) |
 | Apply Discount Every n Orders | Medium | Python | [Apply Discount Every n Orders](1459-apply-discount-every-n-orders) |
 | Bulb Switcher | Medium | — | [Bulb Switcher](319-bulb-switcher) |
+| Bulb Switcher II | Medium | Python | [Bulb Switcher II](672-bulb-switcher-ii) |
 | Car Fleet | Medium | Python | [Car Fleet](883-car-fleet) |
 | Check if All A's Appears Before All B's | Easy | Python | [Check if All A's Appears Before All B's](2243-check-if-all-as-appears-before-all-bs) |
 | Check If String Is a Prefix of Array | Easy | — | [Check If String Is a Prefix of Array](2093-check-if-string-is-a-prefix-of-array) |
