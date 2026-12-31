@@ -4,8 +4,8 @@ This repository contains my DSA practice solutions.
 <!-- GENERATED-README:START -->
 # DSA_Practice — Auto-generated summary
 
-- Total problems discovered: **297**
-- Difficulty: **Easy**: 116, **Hard**: 37, **Medium**: 113, **Basic**: 31
+- Total problems discovered: **298**
+- Difficulty: **Easy**: 117, **Hard**: 37, **Medium**: 113, **Basic**: 31
 
 ---
 ## Array
@@ -234,6 +234,7 @@ This repository contains my DSA practice solutions.
 | Earliest Finish Time for Land and Water Rides II | Medium | Python | [Earliest Finish Time for Land and Water Rides II](3967-earliest-finish-time-for-land-and-water-rides-ii) |
 | Evaluate the Bracket Pairs of a String | Medium | Python | [Evaluate the Bracket Pairs of a String](1934-evaluate-the-bracket-pairs-of-a-string) |
 | Find All Groups of Farmland | Medium | — | [Find All Groups of Farmland](2103-find-all-groups-of-farmland) |
+| Find Center of Star Graph | Easy | — | [Find Center of Star Graph](1916-find-center-of-star-graph) |
 | Find Greatest Common Divisor of Array | Easy | — | [Find Greatest Common Divisor of Array](2106-find-greatest-common-divisor-of-array) |
 | Find Missing Elements | Easy | Python | [Find Missing Elements](4107-find-missing-elements) |
 | Find Subtree Sizes After Changes | Medium | — | [Find Subtree Sizes After Changes](3576-find-subtree-sizes-after-changes) |
